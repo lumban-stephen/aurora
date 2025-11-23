@@ -20,16 +20,8 @@ const Services = () => {
       description: 'Hands-on experience with AI integration.',
     },
     {
-      title: 'Computer Vision',
-      description: 'Practical implementation of YOLOv8 for object detection, image cropping, and analysis.',
-    },
-    {
       title: 'Dev & Deployment Tools',
       description: 'Proficient with Docker, Poetry, version control, and serverless integrations like presigned URL uploads.',
-    },
-    {
-      title: 'Data Pipelines',
-      description: 'Experience managing structured data from uploads to validation, enrichment, and final storage.',
     },
   ];
 

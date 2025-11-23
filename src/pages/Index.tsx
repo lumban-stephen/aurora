@@ -1,4 +1,5 @@
 import InteractiveBentoGallery from '@/components/ui/interactive-bento-gallery';
+import { Helmet } from 'react-helmet-async';
 import { AuroraBackground } from '@/components/ui/aurora-background';
 import { ThemeToggle } from '@/components/ThemeToggle';
 
@@ -38,6 +39,10 @@ const Index = () => {
 
   return (
     <AuroraBackground>
+      <Helmet>
+        <title>Stephen | Portfolio</title>
+        <meta name="description" content="Portfolio of Stephen - AI Integration, Workflow Automation, and App Development." />
+      </Helmet>
       <ThemeToggle />
       <InteractiveBentoGallery
         bentoItems={bentoItems}
